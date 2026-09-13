@@ -1,0 +1,2 @@
+package com.mashakulabukhova.organizationofevents.presentation.screens.events
+
